@@ -72,7 +72,7 @@ If you don't have `/opt/VBoxGuestAdditions-*` path in your VM, refer to the nex 
 4) Reboot your virtual machine. Execute `sudo reboot` in the VM console.
 After the machine restarts, please login to the VM console again.
 
-4) Install Parallels Tools. Execute this commands in the VM console:
+5) Install Parallels Tools. Execute this commands in the VM console:
 ```
 $ sudo mkdir -p /media/cdrom
 
