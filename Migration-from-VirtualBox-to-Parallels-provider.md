@@ -1,4 +1,4 @@
-* _Note: This wiki page has published as a 'draft' yet. If you find some mistakes, please, send am e-mail to legal90@gmail.com. Thank you!_
+* _Note: This wiki page has published as a 'draft' yet. If you find some mistakes, please, send an e-mail to legal90@gmail.com. Thank you!_
 
 This manual describes the way how to migrate your existing virtual machines managed by default VirtualBox provider to the Parallels provider. 
 
@@ -85,14 +85,14 @@ $ sudo /media/cdrom/install
 Follow the steps of Parallels Tools Installer. When the installation completes, you should not restart the VM - just shutdown it by executing `sudo halt` in the VM console.
 
 ## III. Replace the VM uuid in the Vagrant environment
-So, we have prepared the VM and only one step remains - we should put the machine's uuid to the current Vagrant environment. We suggest that your current directory is Vagrant environment (where the `Vagrantfile` and `.vagrant` folder place).
+So, you've prepared the VM and only one step remains - you should put the machine's uuid to the current Vagrant environment. We suggest that your current directory is existing Vagrant environment (where the `Vagrantfile` and `.vagrant` folder place).
 
 ```bash
 $ rm -rf .vagrant/machines/default/virtualbox
 $ mkdir -p .vagrant/machines/default/parallels
 $ echo '5670bea2-313f-4ac9-998d-de2290af3791' > .vagrant/machines/default/parallels/id
 ```
-That's it! You've migrated your virtual environment - now it is Parallels based virtual machine and you can use Vagrant to manage it, as before.
+That's it! You've migrated your virtual environment - now it is a Parallels based virtual machine and you can use Vagrant to manage it, as before.
 
 ### Edit Vagrantfile
 If you want to use customisation options, please edit your Vagrantfile (refer to ["Configuration"](http://parallels.github.io/vagrant-parallels/docs/configuration.html) doc page)
