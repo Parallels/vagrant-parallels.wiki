@@ -80,7 +80,7 @@ block device is write-protected mounting read-only
 $ sudo /media/cdrom/install
 ...
 ```
-Follow the steps of Parallels Tools Installer. When the installation completes, you should not restart it - just shutdown by executing `sudo halt` in the VM console.
+Follow the steps of Parallels Tools Installer. When the installation completes, you should not restart the VM - just shutdown it by executing `sudo halt` in the VM console.
 
 ## III. Replace the VM uuid in the Vagrant environment
 So, we have prepared the VM and only one step remains - we should put the machine's uuid to the current Vagrant environment. We suggest that your current directory is Vagrant environment (where the `Vagrantfile` and `.vagrant` folder place).
