@@ -1,3 +1,5 @@
+* _Note: This wiki page has published as a 'draft' yet. If you find some mistakes, please, send am e-mail to legal90@gmail.com. Thank you!_
+
 This manual describes the way how to migrate your existing virtual machines managed by default VirtualBox provider to the Parallels provider. 
 
 ## For whom this manual is?
