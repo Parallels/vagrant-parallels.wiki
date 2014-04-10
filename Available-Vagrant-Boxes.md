@@ -1,3 +1,8 @@
+ _If you are using the latest versions of Vagrant (>= 1.5.x), please refer to the related documentation page: 
+[Vagrant Parallels Documentation / Boxes](http://parallels.github.io/vagrant-parallels/docs/boxes/index.html)_
+
+_If you are using an older version of Vagrant, you can use these boxes URLs_:
+
 * **Ubuntu 12.04 Server x86_64** 
 [http://download.parallels.com/desktop/vagrant/precise64.box](http://download.parallels.com/desktop/vagrant/precise64.box)
 
