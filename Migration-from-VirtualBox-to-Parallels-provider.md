@@ -5,7 +5,7 @@ This manual describes the way how to migrate your existing virtual machines mana
 ## For whom this manual is?
 We suggest that you are familiar with Vagrant and already have some virtual machine (environment) managed by VirtualBox provider, the default provider shipped with Vagrant.
 
-Flexibility and reproducibility are the main advantages of Vagrant. So, take a look at your existing virtual environment and try to answer on these question:
+Flexibility and reproducibility are the main advantages of Vagrant. So, take a look at your existing virtual environment and try to answer on this question:
 * Can you reproduce this environment from the base box? (using provisioner or some uncomplicated manipulations)?
 
 **If your answer is 'Yes', congratulations - you are really cool and you don't need this manual!**
