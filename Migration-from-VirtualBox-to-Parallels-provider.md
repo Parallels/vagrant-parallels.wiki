@@ -77,7 +77,7 @@ After the machine restarts, please login to the VM console again.
 $ sudo mkdir -p /media/cdrom
 
 $ sudo mount /dev/cdrom* /media/cdrom
-block device is write-protected mounting read-only
+mount: block device /dev/sr0 is write-protected, mounting read-only
 
 $ sudo /media/cdrom/install
 ...
