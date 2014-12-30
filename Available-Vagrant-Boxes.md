@@ -1,18 +1,24 @@
- _If you are using the latest version of Vagrant (>= 1.5.x), please refer to the related documentation page:_
- 
-[Vagrant Parallels Documentation / Boxes](http://parallels.github.io/vagrant-parallels/docs/boxes/index.html)
+ _Relevant documentation page:_ [Vagrant Parallels Documentation / Boxes](http://parallels.github.io/vagrant-parallels/docs/boxes/index.html)
 
-_If you are using an older version of Vagrant, you can use these boxes URLs_:
+### Current Boxes ###
+* [parallels/centos-6.6](https://atlas.hashicorp.com/parallels/boxes/centos-6.6)
+* [parallels/centos-6.6-i386](https://atlas.hashicorp.com/parallels/boxes/centos-6.6-i386)
 
-* **Ubuntu 12.04 Server x86_64** 
-[http://download.parallels.com/desktop/vagrant/precise64.box](http://download.parallels.com/desktop/vagrant/precise64.box)
+* [parallels/centos-7.0](https://atlas.hashicorp.com/parallels/boxes/centos-7.0)
 
-* **Ubuntu 13.10 Server x86_64** 
-[http://download.parallels.com/desktop/vagrant/saucy64.box](http://download.parallels.com/desktop/vagrant/saucy64.box)
+* [parallels/centos-5.11](https://atlas.hashicorp.com/parallels/boxes/centos-5.11)
+* [parallels/centos-5.11-i386](https://atlas.hashicorp.com/parallels/boxes/centos-5.11-i386)
 
-* **CentOS 5.9 x86_64** 
-[http://download.parallels.com/desktop/vagrant/CentOS-5.9-x86_64.box](http://download.parallels.com/desktop/vagrant/CentOS-5.9-x86_64.box)
+* [parallels/ubuntu-14.10](https://atlas.hashicorp.com/parallels/boxes/ubuntu-14.10)
+* [parallels/ubuntu-14.10-i386](https://atlas.hashicorp.com/parallels/boxes/ubuntu-14.10-i386)
 
-* **CentOS 6.5 x86_64** 
-[http://download.parallels.com/desktop/vagrant/CentOS-6.5-x86_64.box](http://download.parallels.com/desktop/vagrant/CentOS-6.5-x86_64.box)
+* [parallels/ubuntu-14.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-14.04)
+* [parallels/ubuntu-14.04-i386](https://atlas.hashicorp.com/parallels/boxes/ubuntu-14.04-i386)
+
+* [parallels/ubuntu-12.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-12.04)
+* [parallels/ubuntu-12.04-i386](https://atlas.hashicorp.com/parallels/boxes/ubuntu-12.04-i386)
+
+* [parallels/debian-7.7](https://atlas.hashicorp.com/parallels/boxes/debian-7.7)
+* [parallels/debian-7.7-i386](https://atlas.hashicorp.com/parallels/boxes/debian-7.7-i386)
+
 
