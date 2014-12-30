@@ -16,7 +16,7 @@
 * [parallels/ubuntu-12.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-12.04)
 * [parallels/ubuntu-12.04-i386](https://atlas.hashicorp.com/parallels/boxes/ubuntu-12.04-i386)
 
-#### Dentos ####
+#### Debian ####
 * [parallels/debian-7.7](https://atlas.hashicorp.com/parallels/boxes/debian-7.7)
 * [parallels/debian-7.7-i386](https://atlas.hashicorp.com/parallels/boxes/debian-7.7-i386)
 
