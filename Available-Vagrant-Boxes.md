@@ -21,8 +21,9 @@
 #### Boot2Docker ####
 * [parallels/boot2docker](https://atlas.hashicorp.com/parallels/boxes/boot2docker)
 
+___
 
-* Deprecated boxes *
+### Deprecated boxes (no updates anymore) ###
 * [parallels/centos-7.1](https://atlas.hashicorp.com/parallels/boxes/centos-7.1)
 * [parallels/debian-7.8](https://atlas.hashicorp.com/parallels/boxes/debian-7.8)
 * [parallels/debian-7.8-i386](https://atlas.hashicorp.com/parallels/boxes/debian-7.8-i386)
