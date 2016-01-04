@@ -28,4 +28,3 @@ ___
 * [parallels/debian-7.8](https://atlas.hashicorp.com/parallels/boxes/debian-7.8)
 * [parallels/debian-7.8-i386](https://atlas.hashicorp.com/parallels/boxes/debian-7.8-i386)
 * [parallels/debian-8.1](https://atlas.hashicorp.com/parallels/boxes/debian-8.1)
-* [parallels/debian-8.1-i386](https://atlas.hashicorp.com/parallels/boxes/debian-8.1-i386)
