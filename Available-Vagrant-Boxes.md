@@ -16,7 +16,7 @@
 
 #### Debian ####
 * [parallels/debian-7.9](https://atlas.hashicorp.com/parallels/boxes/debian-7.9)
-* [parallels/debian-8.2](https://atlas.hashicorp.com/parallels/boxes/debian-8.2)
+* [parallels/debian-8.3](https://atlas.hashicorp.com/parallels/boxes/debian-8.3)
 
 #### Boot2Docker ####
 * [parallels/boot2docker](https://atlas.hashicorp.com/parallels/boxes/boot2docker)
@@ -28,3 +28,4 @@ ___
 * [parallels/debian-7.8](https://atlas.hashicorp.com/parallels/boxes/debian-7.8)
 * [parallels/debian-7.8-i386](https://atlas.hashicorp.com/parallels/boxes/debian-7.8-i386)
 * [parallels/debian-8.1](https://atlas.hashicorp.com/parallels/boxes/debian-8.1)
+* [parallels/debian-8.2](https://atlas.hashicorp.com/parallels/boxes/debian-8.2)
