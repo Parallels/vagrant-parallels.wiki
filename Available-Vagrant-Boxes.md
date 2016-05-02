@@ -9,6 +9,8 @@
 * [parallels/centos-7.2](https://atlas.hashicorp.com/parallels/boxes/centos-7.2)
 
 #### Ubuntu ####
+* [parallels/ubuntu-16.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-16.04)
+* [parallels/ubuntu-16.04-i386](https://atlas.hashicorp.com/parallels/boxes/ubuntu-16.04-i386)
 * [parallels/ubuntu-14.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-14.04)
 * [parallels/ubuntu-14.04-i386](https://atlas.hashicorp.com/parallels/boxes/ubuntu-14.04-i386)
 * [parallels/ubuntu-12.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-12.04)
