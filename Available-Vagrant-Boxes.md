@@ -1,5 +1,7 @@
  _Relevant documentation page:_ [Vagrant Parallels Documentation / Boxes](http://parallels.github.io/vagrant-parallels/docs/boxes/index.html)
 
+Vagrant boxes officially supported by Parallels Inc. are listed below:
+
 ### Current Boxes ###
 #### CentOS ####
 * [parallels/centos-5.11](https://atlas.hashicorp.com/parallels/boxes/centos-5.11)
