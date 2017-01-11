@@ -8,7 +8,7 @@ Vagrant boxes officially supported by Parallels Inc. are listed below:
 * [parallels/centos-5.11-i386](https://atlas.hashicorp.com/parallels/boxes/centos-5.11-i386)
 * [parallels/centos-6.8](https://atlas.hashicorp.com/parallels/boxes/centos-6.8)
 * [parallels/centos-6.8-i386](https://atlas.hashicorp.com/parallels/boxes/centos-6.8-i386)
-* [parallels/centos-7.2](https://atlas.hashicorp.com/parallels/boxes/centos-7.2)
+* [parallels/centos-7.3](https://atlas.hashicorp.com/parallels/boxes/centos-7.3)
 
 #### Ubuntu ####
 * [parallels/ubuntu-16.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-16.04)
@@ -28,6 +28,7 @@ Vagrant boxes officially supported by Parallels Inc. are listed below:
 ___
 
 ### Deprecated boxes (no updates anymore) ###
+* [parallels/centos-7.2](https://atlas.hashicorp.com/parallels/boxes/centos-7.2)
 * [parallels/centos-6.7](https://atlas.hashicorp.com/parallels/boxes/centos-6.7)
 * [parallels/centos-6.7-i386](https://atlas.hashicorp.com/parallels/boxes/centos-6.7-i386)
 * [parallels/centos-7.1](https://atlas.hashicorp.com/parallels/boxes/centos-7.1)
