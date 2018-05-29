@@ -23,19 +23,19 @@ Vagrant boxes officially supported by Parallels Inc. are listed below:
 * [parallels/debian-8.6](https://atlas.hashicorp.com/parallels/boxes/debian-8.6)
 
 #### Boot2Docker ####
-* [parallels/boot2docker](https://atlas.hashicorp.com/parallels/boxes/boot2docker)
+* [parallels/boot2docker](https://app.vagrantup.com/parallels/boxes/boot2docker)
 
 ___
 
 ### Deprecated boxes (no updates anymore) ###
-* [parallels/centos-6.7](https://atlas.hashicorp.com/parallels/boxes/centos-6.7)
-* [parallels/centos-6.7-i386](https://atlas.hashicorp.com/parallels/boxes/centos-6.7-i386)
-* [parallels/centos-7.1](https://atlas.hashicorp.com/parallels/boxes/centos-7.1)
-* [parallels/centos-7.2](https://atlas.hashicorp.com/parallels/boxes/centos-7.2)
-* [parallels/debian-7.8](https://atlas.hashicorp.com/parallels/boxes/debian-7.8)
-* [parallels/debian-7.8-i386](https://atlas.hashicorp.com/parallels/boxes/debian-7.8-i386)
-* [parallels/debian-7.9](https://atlas.hashicorp.com/parallels/boxes/debian-7.9)
-* [parallels/debian-8.1](https://atlas.hashicorp.com/parallels/boxes/debian-8.1)
-* [parallels/debian-8.2](https://atlas.hashicorp.com/parallels/boxes/debian-8.2)
-* [parallels/debian-8.3](https://atlas.hashicorp.com/parallels/boxes/debian-8.3)
-* [parallels/debian-8.5](https://atlas.hashicorp.com/parallels/boxes/debian-8.5)
+* [parallels/centos-6.7](https://app.vagrantup.com/parallels/boxes/centos-6.7)
+* [parallels/centos-6.7-i386](https://app.vagrantup.com/parallels/boxes/centos-6.7-i386)
+* [parallels/centos-7.1](https://app.vagrantup.com/parallels/boxes/centos-7.1)
+* [parallels/centos-7.2](https://app.vagrantup.com/parallels/boxes/centos-7.2)
+* [parallels/debian-7.8](https://app.vagrantup.com/parallels/boxes/debian-7.8)
+* [parallels/debian-7.8-i386](https://app.vagrantup.com/parallels/boxes/debian-7.8-i386)
+* [parallels/debian-7.9](https://app.vagrantup.com/parallels/boxes/debian-7.9)
+* [parallels/debian-8.1](https://app.vagrantup.com/parallels/boxes/debian-8.1)
+* [parallels/debian-8.2](https://app.vagrantup.com/parallels/boxes/debian-8.2)
+* [parallels/debian-8.3](https://app.vagrantup.com/parallels/boxes/debian-8.3)
+* [parallels/debian-8.5](https://app.vagrantup.com/parallels/boxes/debian-8.5)
