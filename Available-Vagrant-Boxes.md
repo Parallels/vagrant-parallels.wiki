@@ -4,23 +4,23 @@ Vagrant boxes officially supported by Parallels Inc. are listed below:
 
 ### Current Boxes ###
 #### CentOS ####
-* [parallels/centos-5.11](https://atlas.hashicorp.com/parallels/boxes/centos-5.11)
-* [parallels/centos-5.11-i386](https://atlas.hashicorp.com/parallels/boxes/centos-5.11-i386)
-* [parallels/centos-6.8](https://atlas.hashicorp.com/parallels/boxes/centos-6.8)
-* [parallels/centos-6.8-i386](https://atlas.hashicorp.com/parallels/boxes/centos-6.8-i386)
-* [parallels/centos-7.3](https://atlas.hashicorp.com/parallels/boxes/centos-7.3)
+* [parallels/centos-5.11](https://app.vagrantup.com/parallels/boxes/centos-5.11)
+* [parallels/centos-5.11-i386](https://app.vagrantup.com/parallels/boxes/centos-5.11-i386)
+* [parallels/centos-6.8](https://app.vagrantup.com/parallels/boxes/centos-6.8)
+* [parallels/centos-6.8-i386](https://app.vagrantup.com/parallels/boxes/centos-6.8-i386)
+* [parallels/centos-7.3](https://app.vagrantup.com/parallels/boxes/centos-7.3)
 
 #### Ubuntu ####
-* [parallels/ubuntu-16.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-16.04)
-* [parallels/ubuntu-16.04-i386](https://atlas.hashicorp.com/parallels/boxes/ubuntu-16.04-i386)
-* [parallels/ubuntu-14.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-14.04)
-* [parallels/ubuntu-14.04-i386](https://atlas.hashicorp.com/parallels/boxes/ubuntu-14.04-i386)
-* [parallels/ubuntu-12.04](https://atlas.hashicorp.com/parallels/boxes/ubuntu-12.04)
-* [parallels/ubuntu-12.04-i386](https://atlas.hashicorp.com/parallels/boxes/ubuntu-12.04-i386)
+* [parallels/ubuntu-16.04](https://app.vagrantup.com/parallels/boxes/ubuntu-16.04)
+* [parallels/ubuntu-16.04-i386](https://app.vagrantup.com/parallels/boxes/ubuntu-16.04-i386)
+* [parallels/ubuntu-14.04](https://app.vagrantup.com/parallels/boxes/ubuntu-14.04)
+* [parallels/ubuntu-14.04-i386](https://app.vagrantup.com/parallels/boxes/ubuntu-14.04-i386)
+* [parallels/ubuntu-12.04](https://app.vagrantup.com/parallels/boxes/ubuntu-12.04)
+* [parallels/ubuntu-12.04-i386](https://app.vagrantup.com/parallels/boxes/ubuntu-12.04-i386)
 
 #### Debian ####
-* [parallels/debian-7.11](https://atlas.hashicorp.com/parallels/boxes/debian-7.11)
-* [parallels/debian-8.6](https://atlas.hashicorp.com/parallels/boxes/debian-8.6)
+* [parallels/debian-7.11](https://app.vagrantup.com/parallels/boxes/debian-7.11)
+* [parallels/debian-8.6](https://app.vagrantup.com/parallels/boxes/debian-8.6)
 
 #### Boot2Docker ####
 * [parallels/boot2docker](https://app.vagrantup.com/parallels/boxes/boot2docker)
