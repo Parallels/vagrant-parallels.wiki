@@ -1,11 +1,15 @@
  _Relevant documentation page:_ [Vagrant Parallels Documentation / Boxes](http://parallels.github.io/vagrant-parallels/docs/boxes/index.html)
 
-## DEPRECATION NOTICE
+## DEPRECATION NOTICE ##
 
-⚠️ Vagrant boxes `parallels/*` listed below are not maintained anymore. We recommend using boxes prepared by the [Bento](https://github.com/chef/bento) community project: [`bento/*` boxes for `parallels` provider](https://app.vagrantup.com/boxes/search?provider=parallels&q=bento)
+⚠️ Vagrant boxes `parallels/*` listed below are not maintained anymore. We recommend using boxes prepared by the [Bento](https://github.com/chef/bento) community project: 
 
+[`bento/*` boxes for `parallels` provider](https://app.vagrantup.com/boxes/search?provider=parallels&q=bento&sort=updated)
+
+or [build your own boxes with Packer](https://parallels.github.io/vagrant-parallels/docs/boxes/packer.html)
 
 ***
+
 
 
 ### Deprecated boxes (no updates anymore) ###
