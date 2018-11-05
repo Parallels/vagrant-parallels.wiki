@@ -1,8 +1,14 @@
  _Relevant documentation page:_ [Vagrant Parallels Documentation / Boxes](http://parallels.github.io/vagrant-parallels/docs/boxes/index.html)
 
-Vagrant boxes officially supported by Parallels Inc. are listed below:
+## DEPRECATION NOTICE
 
-### Current Boxes ###
+⚠️ Vagrant boxes `parallels/*` listed below are not maintained anymore. We recommend using boxes prepared by the [Bento](https://github.com/chef/bento) community project: [`bento/*` boxes for `parallels` provider](https://app.vagrantup.com/boxes/search?provider=parallels&q=bento)
+
+
+***
+
+
+### Deprecated boxes (no updates anymore) ###
 #### CentOS ####
 * [parallels/centos-5.11](https://app.vagrantup.com/parallels/boxes/centos-5.11)
 * [parallels/centos-5.11-i386](https://app.vagrantup.com/parallels/boxes/centos-5.11-i386)
@@ -24,18 +30,3 @@ Vagrant boxes officially supported by Parallels Inc. are listed below:
 
 #### Boot2Docker ####
 * [parallels/boot2docker](https://app.vagrantup.com/parallels/boxes/boot2docker)
-
-___
-
-### Deprecated boxes (no updates anymore) ###
-* [parallels/centos-6.7](https://app.vagrantup.com/parallels/boxes/centos-6.7)
-* [parallels/centos-6.7-i386](https://app.vagrantup.com/parallels/boxes/centos-6.7-i386)
-* [parallels/centos-7.1](https://app.vagrantup.com/parallels/boxes/centos-7.1)
-* [parallels/centos-7.2](https://app.vagrantup.com/parallels/boxes/centos-7.2)
-* [parallels/debian-7.8](https://app.vagrantup.com/parallels/boxes/debian-7.8)
-* [parallels/debian-7.8-i386](https://app.vagrantup.com/parallels/boxes/debian-7.8-i386)
-* [parallels/debian-7.9](https://app.vagrantup.com/parallels/boxes/debian-7.9)
-* [parallels/debian-8.1](https://app.vagrantup.com/parallels/boxes/debian-8.1)
-* [parallels/debian-8.2](https://app.vagrantup.com/parallels/boxes/debian-8.2)
-* [parallels/debian-8.3](https://app.vagrantup.com/parallels/boxes/debian-8.3)
-* [parallels/debian-8.5](https://app.vagrantup.com/parallels/boxes/debian-8.5)
